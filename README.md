@@ -1,9 +1,10 @@
 # Hi, I'm Andrea 👋
 
-**Frontend Developer** at a communication agency in Italy. I build websites,
-landing pages and web apps for clients, from the interface down to the
-backend integration, with a focus on responsive, accessible and well-crafted
-experiences.
+**Full Stack Developer** based in Rome. I build websites, e-commerce,
+web apps and management software for agencies and clients: from the idea to
+the code, from the database to the deploy.
+
+### 🌐 [andrearob.vercel.app](https://andrearob.vercel.app) · portfolio, projects and contacts
 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
@@ -11,6 +12,9 @@ experiences.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Strapi](https://img.shields.io/badge/Strapi-4945FF?logo=strapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
@@ -39,12 +43,13 @@ respective clients or employer and is not public.</sub>
 
 ## 🌱 Currently
 
-- Building web interfaces with React, Next.js and TypeScript
-- Delivering websites and digital products for agencies and their clients
+- Building full stack web apps with Next.js, TypeScript and SQL databases
+- Delivering websites, e-commerce and management software for agencies and clients
 - Digging deeper into performance, accessibility and code quality
 
 ## 📫 Contact
 
+[![Website](https://img.shields.io/badge/Website-andrearob.vercel.app-000000?logo=vercel&logoColor=white)](https://andrearob.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrea%20Robbiani-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrea-robbiani-4350163a1/)
 
 <details>
@@ -52,10 +57,11 @@ respective clients or employer and is not public.</sub>
 
 <br>
 
-Sono un **Frontend Developer** e lavoro in un'agenzia di comunicazione.
-Sviluppo siti web, landing page e web app per clienti, dall'interfaccia
-all'integrazione con il backend, con attenzione a responsive, accessibilità e
-cura dei dettagli.
+Sono un **Full Stack Developer** a Roma. Realizzo siti web, e-commerce,
+web app e gestionali per agenzie e clienti: dall'idea al codice, dal database
+al deploy.
+
+🌐 Portfolio, progetti e contatti: **[andrearob.vercel.app](https://andrearob.vercel.app)**
 
 **Lavori selezionati:**
 
@@ -82,7 +88,7 @@ maneggi in PHP e MySQL, e [StreamFlix](https://github.com/AndRob94/Streamflix),
 landing page di un servizio di streaming
 ([demo](https://androb94.github.io/Streamflix/)).
 
-**Attualmente** sviluppo interfacce con React, Next.js e TypeScript e
-approfondisco performance, accessibilità e qualità del codice.
+**Attualmente** sviluppo web app full stack con Next.js, TypeScript e
+database SQL e approfondisco performance, accessibilità e qualità del codice.
 
 </details>
