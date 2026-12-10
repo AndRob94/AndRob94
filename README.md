@@ -38,6 +38,7 @@ respective clients or employer and is not public.</sub>
 
 | Project | Stack | |
 | --- | --- | --- |
+| [**Portfolio**](https://github.com/AndRob94/portfolio) | HTML · CSS · JS · WebGL | My personal website, in Italian and English · [live](https://andrearob.vercel.app) |
 | [**EquiManage Lite**](https://github.com/AndRob94/Equimanage) | PHP · MySQL | Management app for equestrian centres: horses, owners and deadlines |
 | [**StreamFlix**](https://github.com/AndRob94/Streamflix) | HTML · CSS | Streaming service landing page · [live demo](https://androb94.github.io/Streamflix/) |
 
@@ -81,7 +82,8 @@ gestionali per agenzie e clienti, dall'idea al codice, dal database al deploy.
 
 Il codice appartiene ai rispettivi clienti o datori di lavoro.
 
-**Progetti open source:**
+**Progetti open source:** il codice del mio
+[sito personale](https://github.com/AndRob94/portfolio),
 [EquiManage Lite](https://github.com/AndRob94/Equimanage), gestionale per
 maneggi in PHP e MySQL, e [StreamFlix](https://github.com/AndRob94/Streamflix),
 landing page di un servizio di streaming
