@@ -1,8 +1,8 @@
 # Hi, I'm Andrea 👋
 
-**Full Stack Developer** based in Rome. I build websites, e-commerce,
-web apps and management software for agencies and clients: from the idea to
-the code, from the database to the deploy.
+**Full Stack Developer.** I build websites, e-commerce, web apps and
+management software for agencies and clients: from the idea to the code,
+from the database to the deploy.
 
 ### 🌐 [andrearob.vercel.app](https://andrearob.vercel.app) · portfolio, projects and contacts
 
@@ -57,9 +57,8 @@ respective clients or employer and is not public.</sub>
 
 <br>
 
-Sono un **Full Stack Developer** a Roma. Realizzo siti web, e-commerce,
-web app e gestionali per agenzie e clienti: dall'idea al codice, dal database
-al deploy.
+Sono un **Full Stack Developer**: realizzo siti web, e-commerce, web app e
+gestionali per agenzie e clienti, dall'idea al codice, dal database al deploy.
 
 🌐 Portfolio, progetti e contatti: **[andrearob.vercel.app](https://andrearob.vercel.app)**
 
