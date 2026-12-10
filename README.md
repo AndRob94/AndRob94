@@ -16,11 +16,16 @@ experiences.
 
 ## 🚀 Selected client work
 
-| Project | What it is |
-| --- | --- |
-| [**Brick Archive**](https://brickarchive.it) | Web archive to catalogue and browse LEGO® brick content |
-| [**eLive Music**](https://elivemusic.com) | Web platform for music and live events |
-| [**Piccolo Abruzzo**](https://www.piccoloabruzzo.it) | Website for an Italian restaurant: menu, story and contacts |
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Brick Archive**](https://brickarchive.it) | Catalogue web app for LEGO® collectors | Next.js · TypeScript · MySQL |
+| [**Pixel Archive**](https://pixelarchive.it) | Premium catalogue web app for collectors | Next.js · TypeScript · MySQL |
+| [**AssisTeam24**](https://assisteam24.it) | Management software for care facilities: web app and landing page | Next.js · TypeScript · Tailwind · Supabase |
+| [**D.M.G. ITALIA**](https://www.dmgit.com) | Bilingual corporate website for a medical devices, supplements and drugs company | Next.js · TypeScript · Tailwind · Strapi |
+| [**Zest Italy Tours**](https://www.zestitalytours.com) | Website for a private luxury tour operator in Italy | Next.js · TypeScript · MySQL |
+| [**Salvatore Luciano Furnari**](https://salvatorelucianofurnari.it) | Landing page with CMS for a fintech and blockchain lawyer | Next.js · TypeScript |
+| [**eLive Music**](https://elivemusic.com) | Web platform for music and live events | HTML · CSS · JavaScript |
+| [**Piccolo Abruzzo**](https://www.piccoloabruzzo.it) | Website for a historic Roman restaurant: menu, story and contacts | HTML · CSS |
 
 <sub>Built in a professional context: the source code belongs to the
 respective clients or employer and is not public.</sub>
@@ -52,11 +57,24 @@ Sviluppo siti web, landing page e web app per clienti, dall'interfaccia
 all'integrazione con il backend, con attenzione a responsive, accessibilità e
 cura dei dettagli.
 
-**Lavori selezionati:** [Brick Archive](https://brickarchive.it) (archivio
-web dedicato ai mattoncini LEGO®), [eLive Music](https://elivemusic.com)
-(piattaforma per musica ed eventi live) e
-[Piccolo Abruzzo](https://www.piccoloabruzzo.it) (sito di un ristorante
-italiano). Il codice appartiene ai rispettivi clienti o datori di lavoro.
+**Lavori selezionati:**
+
+- [Brick Archive](https://brickarchive.it) e
+  [Pixel Archive](https://pixelarchive.it): web app di catalogazione per
+  collezionisti (Next.js, TypeScript, MySQL)
+- [AssisTeam24](https://assisteam24.it): gestionale per strutture di cura,
+  web app e landing page (Next.js, TypeScript, Supabase)
+- [D.M.G. ITALIA](https://www.dmgit.com): sito aziendale bilingue di
+  dispositivi medici, integratori e farmaci (Next.js, Strapi)
+- [Zest Italy Tours](https://www.zestitalytours.com): sito di un tour
+  operator di viaggi privati di lusso in Italia (Next.js, TypeScript)
+- [Salvatore Luciano Furnari](https://salvatorelucianofurnari.it): landing
+  page con CMS per un avvocato fintech e blockchain
+- [eLive Music](https://elivemusic.com): piattaforma per musica ed eventi live
+- [Piccolo Abruzzo](https://www.piccoloabruzzo.it): sito di uno storico
+  ristorante romano
+
+Il codice appartiene ai rispettivi clienti o datori di lavoro.
 
 **Progetti open source:**
 [EquiManage Lite](https://github.com/AndRob94/Equimanage), gestionale per
